@@ -1,0 +1,12 @@
+.git
+.github
+.vscode
+node_modules
+nginx/*
+!nginx/conf.d/
+!nginx/conf.d/default.conf
+docker-compose.yml
+duckdns-update.sh
+init-letsencrypt.sh
+npm-debug.log*
+.DS_Store

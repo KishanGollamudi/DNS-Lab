@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#a0720a"/>
+      <stop offset="35%"  stop-color="#c8960c"/>
+      <stop offset="65%"  stop-color="#e8b830"/>
+      <stop offset="100%" stop-color="#b07810"/>
+    </linearGradient>
+  </defs>
+  <path d="M100 140 C 84 116, 78 88, 100 54 C 122 88, 116 116, 100 140 Z"        stroke="url(#g)" stroke-width="7"   stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 140 C 80 120, 64 96, 68 62 C 88 78, 98 116, 100 140 Z"           stroke="url(#g)" stroke-width="7"   stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 140 C 120 120, 136 96, 132 62 C 112 78, 102 116, 100 140 Z"      stroke="url(#g)" stroke-width="7"   stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 142 C 76 126, 52 108, 48 76 C 72 86, 94 120, 100 142 Z"          stroke="url(#g)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 142 C 124 126, 148 108, 152 76 C 128 86, 106 120, 100 142 Z"     stroke="url(#g)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 144 C 72 132, 44 118, 34 88 C 62 94, 90 126, 100 144 Z"          stroke="url(#g)" stroke-width="6"   stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 144 C 128 132, 156 118, 166 88 C 138 94, 110 126, 100 144 Z"     stroke="url(#g)" stroke-width="6"   stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 146 C 70 140, 42 136, 28 112 C 56 116, 86 136, 100 146 Z"        stroke="url(#g)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 146 C 130 140, 158 136, 172 112 C 144 116, 114 136, 100 146 Z"   stroke="url(#g)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="100" cy="126" r="5" stroke="url(#g)" stroke-width="4"/>
+</svg>
